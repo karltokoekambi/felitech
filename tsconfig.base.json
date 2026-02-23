@@ -14,7 +14,23 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@felitech/data-cats-api": ["libs/cat/common/data-cats-api/src/index.ts"],
+      "@felitech/data-cats": ["libs/cat/common/data-cats/src/index.ts"],
+      "@felitech/ui-design-system": [
+        "libs/design-system/ui-design-system/src/index.ts"
+      ],
+      "@felitech/feature-admin": ["libs/cat/admin/feature-admin/src/index.ts"],
+      "@felitech/feature-browse-cats": [
+        "libs/cat/browse/feature-browse-cats/src/index.ts"
+      ],
+      "@felitech/feature-single-cats": [
+        "libs/cat/browse/feature-single-cats/src/index.ts"
+      ],
+      "@felitech/feature-adopt-cats": [
+        "libs/cat/browse/feature-adopt-cats/src/index.ts"
+      ]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }

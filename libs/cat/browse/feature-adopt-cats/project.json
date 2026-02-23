@@ -1,0 +1,9 @@
+{
+  "name": "feature-adopt-cats",
+  "$schema": "../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/cat/browse/feature-adopt-cats/src",
+  "projectType": "library",
+  "tags": [],
+  "// targets": "to see all targets run: nx show project feature-adopt-cats --web",
+  "targets": {}
+}
